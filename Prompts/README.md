@@ -19,5 +19,6 @@ Chaque notice se compose de trois lignes :
 - nom de l'auteur, 
 - titre de l'ouvrage, 
 - date de publication de l'ouvrage, 
-- page(s) de référence dans l'ouvrage. 
+- page(s) de référence dans l'ouvrage.
+ 
 A partir du PDF de ma base de donnée,  extrait moi toutes les notices anthroponymiques dont l'anthroponyme contient le terme "sobek".
