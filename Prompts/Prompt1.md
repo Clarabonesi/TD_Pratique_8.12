@@ -2,7 +2,8 @@
 ## Prompt 1 :
 ---
 date_génération : 2026-12-14  
-modèle :   
+modèle : Mistral Medium 3.5
+Skill : rapide
 ---
 
 Voici le PDF extrait de ma base de donnée Access qui recense les anthroponymes égyptiens.  
