@@ -1,4 +1,9 @@
-# Prompt3
+# Prompt 3
+---
+Date_génération : 2026-12-15  
+Modèle : Mistral Medium 3.5  
+Skill : Réflexion  
+---
 Concernant les épithètes :   
 - nbw, nbwt, maîtresse de Dendera et iwn(y)t, elles font référence à Hathor, inclus les dans le décompte des anthroponymes mentionnant Hathor.  
 - Engendreur fait référence à Horus, inclus le dans le décompte des anthroponymes mentionnant Horus.
