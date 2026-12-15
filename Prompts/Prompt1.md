@@ -1,8 +1,8 @@
 # 2026-12-14  
 ## Prompt 1 :
 ---
-date_génération : 2026-12-14  
-modèle : Mistral Medium 3.5
+Date_génération : 2026-12-14  
+Modèle : Mistral Medium 3.5  
 Skill : rapide
 ---
 
