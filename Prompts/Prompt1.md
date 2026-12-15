@@ -1,5 +1,10 @@
 # 2026-12-14  
 ## Prompt 1 :
+---
+date_génération : 2026-12-14
+modèle : 
+---
+
 Voici le PDF extrait de ma base de donnée Access qui recense les anthroponymes égyptiens.  
 Chaque notice se compose de trois lignes : 
 1. La Ligne 1 concentre les informations de l'anthroponyme et s'organise de gauche à droite : 
