@@ -1,5 +1,4 @@
-# 2026-12-14  
-## Prompt 1 :
+# Prompt 1 :
 ---
 Date_génération : 2026-12-14  
 Modèle : Mistral Medium 3.5  
