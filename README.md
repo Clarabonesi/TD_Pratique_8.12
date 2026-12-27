@@ -1,14 +1,5 @@
 # TD_Pratique_8.12
-Dépôt créé le 7 décembre pour le cours de **M2 Antiquités Numériques**
-<Les textes d’aide sont écrits entre chevrons et sont destinés à être supprimés avant toute sauvegarde>
-
-<Un README : Pourquoi ?
-
-***La documentation d’un jeu de données doit être suffisante pour permettre à n’importe quel réutilisateur de comprendre et d’évaluer sa qualité. Le README fournit des informations complémentaires et accessibles lorsqu’elles ne sont pas déjà mises à disposition dans les métadonnées du jeu de données, dans les métadonnées des fichiers, et/ou dans des fichiers associés, ou des fichiers accessibles à long terme sur des services d’hébergement (entrepôt de fichiers ou publication). Dans ce dernier cas, nous vous prions d’inclure les URLs des documents en question ou leurs références***>
-
-<Privilégier les formats text document (.txt), ou markdown (.md)>
-
-
+Dépôt créé le 7 décembre pour le cours de **M2 Antiquités Numériques**  
 
 Ce fichier README a été généré le 2026-12-8 par CLARA BONESI.
 
@@ -16,60 +7,48 @@ Dernière mise-à-jour le : [YYYY-MM-DD].
 
 # INFORMATIONS GENERALES
 
-## Titre du jeu de données :
+## Titre du jeu de données : TD_Pratique_8.12
  
-## DOI:
- 
-## Adresse de contact :
- 
-<Ci-après suit une liste d’éléments suggérés pour vous aider à enrichir, si nécessaire, votre documentation. La pertinence de certains dépend de la discipline du jeu de données ou du contexte de production>
-
-<***Supprimer toute section non-applicable***>
+## Adresse de contact : clara.bonesi@univ-lyon2.fr
 
 # INFORMATIONS METHODOLOGIQUES
 
-## Conditions environnementales / experimentales : 
+## Conditions environnementales / expérimentales :   
+Travail autonome en classe et à la maison
 
-## Description des sources et méthodes utilisées pour collecter et générer les données :
-<Si applicable, décrire les standards, les informations de calibration, les instruments utilisés, etc.>
+## Description des sources et méthodes utilisées pour collecter et générer les données :  
+Les sources utilisées pour collecter les données sont issues de ma base de données Access, construite sur le modèle de la base de données AGEA de l'IFAO et complétée par un travail de compilation d'anthroponymes à partir du *Personennamen* d'Herman Ranke (1936, 1952, 1975).     
+Ces données ont ensuite été exploitées à l'aide de l'IA Mistral.
 
 ## Méthodes de traitement des données :
-<Si applicable, décrire le traitement des données et inclure tout détail pouvant être important pour réutiliser ou reproduire les données. Commenter chaque étape.
-Par exemple, inclure les méthodes de nettoyage et d’analyse ; les codes et/ou algorithmes ; les procédés d’anonymisation ou de pseudonymisation pour les données sensibles concernant les humains ou des espèces menacées>
+La base de données a été versée dans Mistral avec un paragraphe expliquant sa structure, son but et mes attentes (cf. Prompt1.md). Les données ont ensuite été traitées par des prompts adressés à Mistral.  
 
-## Procédures d’assurance-qualité appliquées sur les données :
-
-## Autres informations contextuelles :
-<Toute information que vous considérez importante pour évaluer la qualité du jeu de données ou pour sa réutilisation : par exemple, des informations concernant les logiciels nécessaires pour interpréter les données.
-Si applicable et non-inclus préalablement, ajouter les noms complets et les versions de tous les logiciels, de tous les paquets et de toutes les librairies nécessaires pour lire et interpréter les données *e.g.* pour compiler les scripts.>
+## Procédures d’assurance-qualité appliquées sur les données :    
+Les données ont été revérifiées pour chaque output et corrigées si nécessaire.  
 
 # APERCU DES DONNEES ET FICHIERS
 
-
 ## Convention de nommage des fichiers :
 
-## Arborescence/plan de classement des fichiers :
+Les fichiers ont été nommés selon le format suivant :   
+la date sous la forme année-mois-jour relié par un tiret au nom du fichier .md
+(ex. 2026-12-8-Prompt1.md)
 
+# INFORMATIONS SPECIFIQUES AUX DONNEES POUR : 
+## Le dossier Prompts :  
+Ce dossier contient les fichiers des prompts adressés à Mistral. Chacun de ces fichiers s'organise de la manière suivante : 
+- la date au format année-mois-jour
+- un en-tête de métadonnées contenant la date sous ce même format, le modèle d'IA utilisé et les skills mobilisés
+- le prompt au format Markdown, exactement comme il a été formulé dans le chat IA.
 
-# INFORMATIONS SPECIFIQUES AUX DONNEES POUR : [NOM DU FICHIER]
+## Le dossier DATA :  
+Ce dossier contient les output des prompts déposés dans Mistral. Chacun de ces fichiers s'organisent de la manière suivante :
+- la date au format année-mois-jour
+- l'output au format markdown, tel que l'IA l'a fournit  
+Certaines des données n'ont pas pu être extraite, notamment les graphiques, et on alors été fournit sous la forme d'un tableau markdown.
 
-<Le cas échéant, reproduire cette section pour chaque dossier ou fichier.
-Les éléments se répétant peuvent être expliqués dans une section initiale commune.>
-
-<Pour les données tabulaires, fournir un dictionnaire des données/manuel de codage contenant les informations suivantes :>
-## Liste des variables/entêtes de colonne :
-
-Pour chaque nom de variable ou entête de colonne, indiquer :
- 
-    -- le nom complet de la variable sous forme “lisible par les humains” ; 
-    -- la description de la variable ; 
-    -- unité de mesure, si applicable ; 
-    -- séparateur décimal *i.e.* virgule ou point, si applicable ; 
-    -- valeurs autorisées : liste ou plage de valeurs, ou domaine ;
-    -- format, si applicable, e.g. date>
-
-## Code des valeurs manquantes : 
-<Definir les codes ou symboles utilisés pour les valeurs manquantes.>
-
-## Informations additionnelles : 
-<Toute information que vous jugez utile pour mieux comprendre le fichier>
+## Le dossier Journal : 
+Ce dossier contient, jour par jour, un texte récapitulant les diverses réalisations (prompts, output, remarques, questions) en lien avec le projet. Ces fichiers prennent la forme d'un journal de bord organisé de la manière suivante : 
+- la date au format année-mois-jour
+- le fichier ou la réalisation concernées (ex. Prompt1 ; Résultat-Prompt1)
+- le texte contenant les explications du travail réalisé depuis mon point de vue, avec mes remarques personnelles, des questionnements, etc... En soit, tout ce qui permet de documenter la réalisation du projet.
